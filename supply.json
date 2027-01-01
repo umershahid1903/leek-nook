@@ -1,6 +1,6 @@
 {
   "mint": "ApZuxdpzMrbEYTGEzeY9afh5pj9d6qPRJCTgQYiipbKg",
-  "supply": "729848281.473672359",
-  "changedAt": "2026-12-31T17:08:37.242Z",
+  "supply": "729848281.17486282",
+  "changedAt": "2027-01-01T00:56:04.733Z",
   "source": "solana getTokenSupply"
 }
